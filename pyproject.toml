@@ -15,7 +15,7 @@ dev = [
     "pytest-django==4.14.0",
     "pytest==9.1.1",
     "ruff==0.17.1",
-    "ty==0.0.90",
+    "ty==1.0.0",
 ]
 
 [tool.uv]
